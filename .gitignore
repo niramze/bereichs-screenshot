@@ -1,0 +1,4 @@
+*.exe
+*.TMP
+bin/
+obj/
